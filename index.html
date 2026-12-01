@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05030b">
+  <meta name="description" content="El Mago Karbery, ilusionista. No solo es un show, es una experiencia mágica. Contáctalo y síguelo en redes sociales.">
+  <title>El Mago Karbery | Ilusionista</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: #05030b;
+    }
+
+    body {
+      min-height: 100svh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .page {
+      width: min(100%, 760px);
+      margin: 0 auto;
+      line-height: 0;
+      position: relative;
+      background: #05030b;
+      overflow: hidden;
+    }
+
+    .poster {
+      display: block;
+      width: 100%;
+      height: auto;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .social-link {
+      position: absolute;
+      display: block;
+      z-index: 2;
+      border-radius: 50%;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      outline: none;
+      transition: background-color .16s ease, box-shadow .16s ease, transform .16s ease;
+    }
+
+    .social-link:hover {
+      background: rgba(255, 255, 255, .09);
+      box-shadow: 0 0 0 2px rgba(255, 255, 255, .9), 0 0 22px rgba(255, 207, 55, .7);
+      transform: scale(1.025);
+    }
+
+    .social-link:focus-visible {
+      background: rgba(255, 255, 255, .10);
+      box-shadow: 0 0 0 4px #fff, 0 0 0 8px #e9b92e;
+    }
+
+    /* Zonas transparentes alineadas con los cuatro iconos del cartel.
+       Las medidas están expresadas en porcentaje para conservar su posición
+       cuando la imagen cambia de tamaño. */
+    .whatsapp { left: 12.3%; top: 75.0%; width: 21.1%; height: 14.7%; }
+    .facebook-one { left: 32.2%; top: 75.0%; width: 20.3%; height: 14.7%; }
+    .tiktok { left: 50.9%; top: 75.0%; width: 19.7%; height: 14.7%; }
+    .facebook-two { left: 69.1%; top: 75.0%; width: 21.3%; height: 14.7%; }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .social-link { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page" aria-label="Página oficial de El Mago Karbery">
+    <img
+      class="poster"
+      src="./karbery-poster.png"
+      alt="El Mago Karbery, ilusionista. No solo es un show, es una experiencia mágica. En la parte inferior aparecen los accesos a WhatsApp, Facebook, TikTok y otra página de Facebook."
+      width="1024"
+      height="1536"
+      fetchpriority="high"
+    >
+
+    <a
+      class="social-link whatsapp"
+      href="https://wa.me/524525006749"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Contactar a El Mago Karbery por WhatsApp al 452 500 6749"
+      title="WhatsApp"
+    ><span class="sr-only">WhatsApp: 452 500 6749</span></a>
+
+    <a
+      class="social-link facebook-one"
+      href="https://www.facebook.com/share/1J6uwPP5xg/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Abrir primera página de Facebook de El Mago Karbery"
+      title="Facebook — página 1"
+    ><span class="sr-only">Facebook — página 1</span></a>
+
+    <a
+      class="social-link tiktok"
+      href="https://www.tiktok.com/@karberymagic?_r=1&_t=ZS-9BUmReFCb92"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Abrir perfil de TikTok de @karberymagic"
+      title="TikTok"
+    ><span class="sr-only">TikTok: @karberymagic</span></a>
+
+    <a
+      class="social-link facebook-two"
+      href="https://www.facebook.com/share/1A8gJVMeh3/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Abrir segunda página de Facebook de El Mago Karbery"
+      title="Facebook — página 2"
+    ><span class="sr-only">Facebook — página 2</span></a>
+  </main>
+</body>
+</html>
